@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <!doctype html>
+
+  <html lang="ur" dir="rtl">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>myTunes - Tailwind Replica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom gradient and minor overrides to better match the screenshot */
+      :root {
+        --deep-purple: #2b0b3a;
+        --accent: #4f148c
+      }
+
+      body {
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-gray-100">
+    <!-- Top nav (mobile) -->
+    <header class="bg-gradient-to-b from-[#21042a] via-[#3b0f57] to-[#2b0b3a]">
+      <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div class="text-2xl font-bold">myTunes</div>
+        <nav class="hidden md:flex gap-6 text-[20px]">
+          <a href="#" class="opacity-80 hover:opacity-100">Overview</a>
+          <a href="#music" class="opacity-80 hover:opacity-100">Music</a>
+          <a href="#movies" class="opacity-80 hover:opacity-100">Movies</a>
+          <a href="#gift" class="opacity-80 hover:opacity-100">Gift Cards</a>
+        </nav>
+        <button class="md:hidden text-white">☰</button>
+      </div>
+      <!-- Hero -->
+      <div class="max-w-3xl mx-auto text-center py-16 px-4">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight">myTunes</h1>
+        <p class="mt-4 text-lg md:text-3xl text-purple-200">Your music, movies, and TV shows take centre stage.</p>
+        <p class="mt-6 max-w-xl mx-auto text-[20px] text-purple-100 opacity-80">muTunes is the best way to organize and
+          enjoy the music, movies, and TV shows you already have -
+          and shop for the once you want. Enjoy all the entertainment myTunes has to offer on your Mac and PC.</p>
+      </div>
+    </header> <!-- Music Section -->
+    <section id="music" class="bg-[#351349] text-center py-16">
+      <div class="max-w-3xl mx-auto px-4">
+        <div class="inline-flex items-center gap-3 text-white/90">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-2v13" />
+          </svg>
+          <h1 class="text-6xl font-semibold">Music</h1>
+        </div>
+        <p class="mt-4 text-purple-200 text-3xl">45 million songs. Zero ads.</p>
+        <p class="mt-6 text-[20px] text-purple-100 max-w-full mx-auto">Stream over 45 million songs, Or download albums
+          and tracks to listen offline. All the music in your personal
+          myTunes library-no matter where it came from-live right alongside the Orange music catelog. Start your free
+          three
+          month trail with no commitment, and cancel anytime</p>
+
+        <div class="mt-8">
+          <a href="#"
+            class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold px-6 py-3 rounded-lg shadow">Start
+            Your Free Trial</a>
+        </div>
+
+        <!-- device mockups -->
+        <div class="mt-12 flex justify-center">
+          <div class="grid grid-cols-2 gap-4 w-full max-w-2xl">
+            <!-- <div class="bg-white rounded-xl p-4 shadow-md">
+        <div class="h-40 bg-gray-100 rounded-md flex items-center justify-center text-gray-400">Album grid image</div>
+      </div> -->
+            <!-- <div class="bg-white rounded-xl p-4 shadow-md">
+        <div class="h-40 bg-gray-100 rounded-md flex items-center justify-center text-gray-400">Phone mockup</div>
+      </div> -->
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center  bg-gradient-to-t from-white/90 to-yellow-500/"><img src="pictures/music.png"
+          alt=""></div>
+    </section> <!-- Movies section -->
+    <section id="movies" class="bg-white text-gray-800 py-16">
+      <div class="max-w-3xl mx-auto  px-4 ">
+        <h3 class="text-2xl font-semibold">The movie and TV collection you always wished for. Granted.</h3>
+        <p class="mt-4 text-[20px] text-gray-600">With over 100,000 movies and Tv shows to choose from,there's always
+          something great to watch
+          on myTunes and if you watch on orange TV 4K, you,ll be able to enjoy a tremendous selection
+          of your favorite content in 4K HDR. So get ready to enjoy episodes of your favorite TV shows or hit movies
+          you've been waiting <br>
+
+        </p>
+        <div class="mt-8 text-center">
+          <button class="bg-[#4f148c] text-white px-5 py-2 rounded-md">Read More</button>
+        </div>
+
+        <div class="mt-10">
+          <img src="pictures/music2.png" alt="">
+        </div>
+      </div>
+
+    </section> <!-- Entertainment banner -->
+    <section class="bg-gradient-to-b from-[#2b0b3a] via-[#3b0f57] to-[#21042a] text-white py-16">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <h4 class="text-2xl font-semibold">A world of entertainment. Available wherever you are.</h4>
+        <p class="mt-4 text-[20px] text-purple-200 max-w-2xl mx-auto ">Lorem ipsum dolor sit amet consectetur adipisicing
+          elit. Natus eius reiciendis aspernatur labore, quas veniam nemo rem modi rerum
+          quo quidem quos hic aut exercitationem dicta sequi? Nostrum natus quisquam
+          id nesciunt mollitia quasi dolorem amet ut dolore, eius ipsam?</p>
+      </div>
+    </section> <!-- Gift Cards -->
+    <section id="gift" class="bg-white py-12">
+      <div class=" flex items-center justify-center max-w-3xl mx-auto px-4 text-center p-6">
+        
+             <div class="col-span-1 md:col-span-1 flex items-center justify-center">
+              <div class="w-1/2">
+                <img src="pictures/card.png" alt="">
+              </div>
+               
+            </div> 
+            <div class="md:col-span-2 text-left w-1/2 p-6">
+              <p class="text-sm text-gray-700">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta commodi
+                inventore pariatur dolores amet, quod enim dolore incidunt. Porro incidunt nesciunt ad necessitatibus
+                est perferendis deleniti non similique blanditiis, adipisci veniam repellat qui voluptates quae
+                consectetur illo temporibus. Impedit, perspiciatis!</p>
+              <div class="mt-4">
+                <button class="bg-[#4f148c] text-white px-4 py-2 rounded">Buy Gift Card</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> <!-- Footer -->
+    <footer class="bg-[#2b0b3a] text-purple-100 py-8">
+      <div class="max-w-5xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div>
+          <h6 class="font-semibold">Shop & Learn</h6>
+          <ul class="mt-3 text-sm opacity-80">
+            <li>Music</li>
+            <li>Movies</li>
+          </ul>
+        </div>
+        <div>
+          <h6 class="font-semibold">Orange Store</h6>
+          <ul class="mt-3 text-sm opacity-80">
+            <li>Stores</li>
+          </ul>
+        </div>
+        <div>
+          <h6 class="font-semibold">Education & Business</h6>
+          <ul class="mt-3 text-sm opacity-80">
+            <li>Enterprise</li>
+          </ul>
+        </div>
+        <div>
+          <h6 class="font-semibold">About Orange</h6>
+          <ul class="mt-3 text-sm opacity-80">
+            <li>Company</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-8 text-center text-sm text-purple-200 opacity-70">© Copyright 2025 myTunes</div>
+
+    </footer>
+  </body>
+
+  </html>
+</body>
+
+</html>
